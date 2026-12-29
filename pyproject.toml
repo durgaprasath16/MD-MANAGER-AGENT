@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md-manager-agent"
+version = "4.0.0"
+description = "MD-MANAGER-AGENT — Master Director & Project Team Lead multi-agent suite with 3 Daily-Updated Inside Agents, 12+ plug-and-play specialist subagents, dynamic skill routing, and a compulsory >= 9.8/10 dual-rating redo loop."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "durgaprasath16" }]
+keywords = ["ai-agents", "multi-agent", "team-lead", "antigravity", "qa-gate", "video-editing", "automation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/durgaprasath16/MD-MANAGER-AGENT"
+Repository = "https://github.com/durgaprasath16/MD-MANAGER-AGENT"
+
+[project.scripts]
+md-manager = "md_manager.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["md_manager*"]
+
+[tool.setuptools.package-data]
+md_manager = ["data/*.json"]
